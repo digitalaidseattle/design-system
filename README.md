@@ -48,3 +48,7 @@ Prompts to try first:
 - **Illustrations** on the website: [Storyset](https://storyset.com) by Freepik.
 - **Icons:** [Material Symbols](https://fonts.google.com/icons) (Apache 2.0), plus GitHub and LinkedIn marks.
 - **Fonts:** Montserrat and Oswald (SIL Open Font License), via Fontsource.
+
+## License
+
+[MIT](LICENSE) © 2026 Paige Han. Digital Aid Seattle and anyone else may use, change and share it under the MIT terms, keeping this copyright notice. Third-party icons and fonts keep their own licenses (see Credits).
