@@ -2,8 +2,6 @@
 
 A code-first component library for the Digital Aid Seattle website, built with MUI v6 (like the site)
 
-**Designed and built by [Design TST team - Paige Han](https://github.com/paige-han) for [Digital Aid Seattle](https://www.digitalaidseattle.org).**
-
 ## Get started
 
 You need [Node.js](https://nodejs.org) 20 or newer.
@@ -51,3 +49,5 @@ Prompts to try first:
 ## License
 
 [MIT](LICENSE) © 2026 Paige Han. Digital Aid Seattle and anyone else may use, change and share it under the MIT terms, keeping this copyright notice. Third-party icons and fonts keep their own licenses (see Credits).
+
+**Designed and built by [Design TST team](https://github.com/paige-han) for [Digital Aid Seattle](https://www.digitalaidseattle.org).**
