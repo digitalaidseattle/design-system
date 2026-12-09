@@ -39,9 +39,8 @@ Prompts to try first:
 
 ## Credits
 
-- **Design and development:** [Paige Han](https://github.com/paige-han), volunteer designer at Digital Aid Seattle.
-  Built from the Digital Aid Seattle Figma style guide (Foundations) and the live website's design,
-  using Claude Code.
+- **Design and development:** Design TST team at Digital Aid Seattle.
+  Built from the Digital Aid Seattle Figma style guide (Foundations) and the live website's design.
 - **Illustrations** on the website: [Storyset](https://storyset.com) by Freepik.
 - **Icons:** [Material Symbols](https://fonts.google.com/icons) (Apache 2.0), plus GitHub and LinkedIn marks.
 - **Fonts:** Montserrat and Oswald (SIL Open Font License), via Fontsource.
