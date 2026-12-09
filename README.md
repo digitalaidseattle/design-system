@@ -1,9 +1,8 @@
 # Digital Aid Seattle Design System
 
-A code-first component library for the Digital Aid Seattle website, built with MUI v6 (like the site),
-designed by prompt with Claude Code and previewed in Storybook.
+A code-first component library for the Digital Aid Seattle website, built with MUI v6 (like the site)
 
-**Designed and built by [Paige Han](https://github.com/paige-han) for [Digital Aid Seattle](https://www.digitalaidseattle.org).**
+**Designed and built by [Design TST team - Paige Han](https://github.com/paige-han) for [Digital Aid Seattle](https://www.digitalaidseattle.org).**
 
 ## Get started
 
