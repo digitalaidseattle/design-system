@@ -11,9 +11,7 @@ npm install
 npm run storybook
 ```
 
-Storybook opens at http://localhost:6006.
-
-Published Storybook: https://paige-han.github.io/Design-system-DAS/
+Published Storybook: [https://paige-han.github.io/Design-system-DAS/](https://digitalaidseattle.github.io/design-system/)
 
 ## Where things live
 
