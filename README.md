@@ -3,6 +3,8 @@
 A code-first component library for the Digital Aid Seattle website, built with MUI v6 (like the site),
 designed by prompt with Claude Code and previewed in Storybook.
 
+**Designed and built by [Paige Han](https://github.com/paige-han) for [Digital Aid Seattle](https://www.digitalaidseattle.org).**
+
 ## Get started
 
 You need [Node.js](https://nodejs.org) 20 or newer.
@@ -37,3 +39,12 @@ Prompts to try first:
 - "Add a small size to Button: 32px tall with 16px side padding. Add it to the theme and the stories."
 - "Build an FAQ section from MUI Accordion with our tokens."
 - `/new-component Testimonial card: quote, name and role, with a photo option`
+
+## Credits
+
+- **Design and development:** [Paige Han](https://github.com/paige-han), volunteer designer at Digital Aid Seattle.
+  Built from the Digital Aid Seattle Figma style guide (Foundations) and the live website's design,
+  using Claude Code.
+- **Illustrations** on the website: [Storyset](https://storyset.com) by Freepik.
+- **Icons:** [Material Symbols](https://fonts.google.com/icons) (Apache 2.0), plus GitHub and LinkedIn marks.
+- **Fonts:** Montserrat and Oswald (SIL Open Font License), via Fontsource.
