@@ -11,7 +11,7 @@ npm install
 npm run storybook
 ```
 
-Published Storybook: [https://paige-han.github.io/Design-system-DAS/](https://digitalaidseattle.github.io/design-system/)
+Published Storybook: [https://digitalaidseattle.github.io/design-system/](https://digitalaidseattle.github.io/design-system/)
 
 ## Where things live
 
@@ -45,6 +45,6 @@ Prompts to try first:
 
 ## License
 
-[MIT](LICENSE) © 2026 Paige Han. Digital Aid Seattle and anyone else may use, change and share it under the MIT terms, keeping this copyright notice. Third-party icons and fonts keep their own licenses (see Credits).
+[MIT](LICENSE) © 2026. Digital Aid Seattle and anyone else may use, change and share it under the MIT terms, keeping this copyright notice. Third-party icons and fonts keep their own licenses (see Credits).
 
-**Designed and built by [Design TST team](https://github.com/paige-han) for [Digital Aid Seattle](https://www.digitalaidseattle.org).**
+**Designed and built by Design TST team for [Digital Aid Seattle](https://www.digitalaidseattle.org).**
