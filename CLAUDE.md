@@ -73,7 +73,7 @@ Skeleton) show the MUI code to use.
 - Forms: TextField (label above, helper, error, optional, multiline), CheckboxField
 - Feedback: Alert (MUI), ProgressBar (MUI LinearProgress), Skeleton (MUI) + ProjectCardSkeleton,
   EmptyState (neutral or error tone), ErrorState (404/500 page body)
-- Cards (all MUI Card): IconCard, FeatureCard, ProjectCard, EventCard, TeamCard, VolunteerPositionCard, HighlightCard
+- Cards (all MUI Card): IconCard, FeatureCard, ProjectCard, EventCard, TeamCard, VolunteerPositionCard, HighlightCard, UpdateCard
 - Sections: Header (desktop + mobile menu), Footer
 - Patterns: NewsletterForm, ContactForm (src/patterns/), with "Patterns/Guidelines"
 - Pages: Projects (ready, loading, no matches, load error), 404 and 500

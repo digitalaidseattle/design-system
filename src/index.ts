@@ -28,6 +28,7 @@ export * from "./components/EventCard";
 export * from "./components/TeamCard";
 export * from "./components/VolunteerPositionCard";
 export * from "./components/HighlightCard";
+export * from "./components/UpdateCard";
 
 export * from "./components/Skeleton";
 export * from "./components/EmptyState";

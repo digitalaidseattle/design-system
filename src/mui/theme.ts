@@ -389,6 +389,26 @@ export const theme = createTheme({
       },
     },
 
+    /* ---------- Stepper: venture stage ---------- */
+    MuiStepIcon: {
+      styleOverrides: {
+        root: { color: color.border.strong, "&.Mui-active, &.Mui-completed": { color: color.bg.action } },
+        text: { ...typography.labelMedium, fill: color.text.onAction },
+      },
+    },
+    MuiStepLabel: {
+      styleOverrides: {
+        label: {
+          ...typography.labelMedium,
+          color: color.text.tertiary,
+          "&.Mui-active, &.Mui-completed": { ...typography.labelMedium, color: color.text.primary },
+        },
+      },
+    },
+    MuiStepConnector: {
+      styleOverrides: { line: { borderColor: color.border.default } },
+    },
+
     /* ---------- Feedback ---------- */
     MuiAlert: {
       styleOverrides: {
